@@ -225,4 +225,17 @@ export const PRODUCT_DETAILS = {
             {q: 'Is there a free plan?', a: 'Yes. A free plan is available, and paid plans start at ₱1,119 per month.'},
         ],
     },
+    'riders-quest': {
+        metaTitle: 'Riders Quest: Gamified Riding App in the Philippines',
+        metaDescription: 'Turn every ride into a quest. Discover cafés and viewpoints across the Philippines, check in to earn XP and points, and unlock rewards. Free to download.',
+        audience: ['Motorcycle and bike riders', 'Riding crews', 'Cafés and partner businesses'],
+        appCategory: 'GameApplication',
+        offer: {price: '0', note: 'Free to download'},
+        faqs: [
+            {q: 'How does Riders Quest work?', a: 'Pick a stop on the map, like a café or a viewpoint, and ride there. When you arrive, check in to earn XP and points that level you up and unlock rewards.'},
+            {q: 'Where can I ride?', a: 'Stops are spread across the Philippines, from nearby cafés to long rides to scenic viewpoints.'},
+            {q: 'What can I do with my points?', a: 'Spend them in the Garage shop on profile borders and banners, or on perks from partner businesses.'},
+            {q: 'Is Riders Quest free?', a: 'Yes. Riders Quest is free to download and play.'},
+        ],
+    },
 };
