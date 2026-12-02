@@ -1,16 +1,15 @@
-import {useMemo, useState} from 'react';
-import {Link} from 'react-router-dom';
+import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import Icon from '../components/Icon.jsx';
 import Reveal from '../components/Reveal.jsx';
 
 const team = [
     {
         id: 1,
-        name: 'Kurt Lupin Orioque',
+        name: 'Kurt',
         role: 'Owner & IT Consultant',
         bio: 'Drives vision, culture, and long term strategy.',
-        skills: ['Leadership', 'Growth', 'Technical Skills'],
-        avatar: '/team-members-pictures/kurt-picture.jpg'
+        skills: ['Leadership', 'Growth', 'Technical Skills']
     },
     {
         id: 3,
@@ -50,8 +49,8 @@ export default function Members() {
     return (
         <>
             <section className="relative -mt-16 overflow-hidden pt-16">
-                <div className="bg-grid mask-fade-b absolute inset-0 -z-10"/>
-                <div className="absolute left-1/2 top-0 -z-10 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-brand-200/40 blur-3xl"/>
+                <div className="bg-grid mask-fade-b absolute inset-0 -z-10" />
+                <div className="absolute left-1/2 top-0 -z-10 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-brand-200/40 blur-3xl" />
                 <div className="container-page pb-14 pt-16 text-center sm:pt-24">
                     <Reveal>
                         <p className="eyebrow">Our team</p>
@@ -70,11 +69,10 @@ export default function Members() {
                                     key={r}
                                     onClick={() => setActiveRole(r)}
                                     aria-pressed={active}
-                                    className={`rounded-full px-4 py-2 text-sm font-medium transition ${
-                                        active
+                                    className={`rounded-full px-4 py-2 text-sm font-medium transition ${active
                                             ? 'bg-ink-900 text-white shadow'
                                             : 'border border-ink-200 bg-white text-ink-600 hover:border-ink-300 hover:text-ink-900'
-                                    }`}
+                                        }`}
                                 >
                                     {r}
                                 </button>
@@ -123,7 +121,7 @@ export default function Members() {
                         </div>
                         <Link to="/contact-us" className="btn-primary shrink-0 px-6 py-3.5 text-base">
                             Get Started
-                            <Icon name="arrow-right" className="h-4 w-4"/>
+                            <Icon name="arrow-right" className="h-4 w-4" />
                         </Link>
                     </Reveal>
                 </div>
