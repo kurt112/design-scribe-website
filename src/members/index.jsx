@@ -6,36 +6,50 @@ import Reveal from '../components/Reveal.jsx';
 const team = [
     {
         id: 1,
-        name: 'Kurt',
+        name: 'Lupin Ori',
         role: 'Owner & IT Consultant',
-        bio: 'Drives vision, culture, and long term strategy.',
-        skills: ['Leadership', 'Growth', 'Technical Skills']
+        bio: 'Sets the company’s vision and long-term strategy, and advises clients on the right technology for their goals.',
+        skills: ['Leadership', 'Strategy', 'IT Consulting'],
+        avatar: '/team-members-pictures/kurt-picture.jpg'
     },
     {
         id: 3,
         name: 'Jea Maureen Geulen',
         role: 'COO',
-        bio: 'Drives revenue growth by building strong client relationships and delivering tailored solutions that exceed expectations.',
-        skills: ['Sales', 'Marketing', 'Trading', 'Presentation'],
-        avatar: '/team-members-pictures/jea-picture.jpg'
-    },
-    {
-        id: 4,
-        name: 'Patrick Semilla',
-        role: 'Lead Quality Assurance',
-        bio: 'Ensures product excellence through rigorous testing and continuous process improvement.',
-        skills: ['Quality Assurance', 'Testing', 'Leadership', 'Efficiency', 'Sales'],
-        avatar: '/team-members-pictures/patrick-picture.jpg'
+        bio: 'Builds strong client relationships and shapes tailored solutions that help clients grow.',
+        skills: ['Client Relations', 'Sales', 'Marketing', 'Presentation'],
+        avatar: '/team-members-pictures/jea-portrait.jpg'
     },
     {
         id: 5,
         name: 'Aaron Paul Habel',
         role: 'Quality Assurance Engineer',
-        bio: 'Delivers reliable products by designing and executing thorough test plans, ensuring quality at every stage of development.',
-        skills: ['Testing', 'Automation', 'Attention to Detail'],
+        bio: 'Designs and runs thorough test plans, so every release is reliable from the first build to launch.',
+        skills: ['Test Planning', 'Test Automation', 'Attention to Detail'],
         avatar: '/team-members-pictures/habel-picture.png'
     },
 ];
+
+// Shows the photo, or a person icon when there is no photo or it fails to load.
+function Avatar({ src, name }) {
+    const [failed, setFailed] = useState(false);
+    if (!src || failed) {
+        return (
+            <div role="img" aria-label={name} className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-100 to-brand-200">
+                <Icon name="user" strokeWidth={1.5} className="h-24 w-24 text-brand-600" />
+            </div>
+        );
+    }
+    return (
+        <img
+            src={src}
+            alt={name}
+            loading="lazy"
+            onError={() => setFailed(true)}
+            className="h-full w-full object-cover object-[50%_25%] transition duration-500 group-hover:scale-[1.03]"
+        />
+    );
+}
 
 const roles = ['All', ...Array.from(new Set(team.map(t => t.role)))];
 
@@ -70,8 +84,8 @@ export default function Members() {
                                     onClick={() => setActiveRole(r)}
                                     aria-pressed={active}
                                     className={`rounded-full px-4 py-2 text-sm font-medium transition ${active
-                                            ? 'bg-ink-900 text-white shadow'
-                                            : 'border border-ink-200 bg-white text-ink-600 hover:border-ink-300 hover:text-ink-900'
+                                        ? 'bg-ink-900 text-white shadow'
+                                        : 'border border-ink-200 bg-white text-ink-600 hover:border-ink-300 hover:text-ink-900'
                                         }`}
                                 >
                                     {r}
@@ -91,12 +105,7 @@ export default function Members() {
                         {filtered.map((m, i) => (
                             <Reveal key={m.id} delay={i * 80} as="article" className="card group flex flex-col overflow-hidden transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_-20px_rgb(15_27_51/0.3)]">
                                 <div className="aspect-[4/3.6] overflow-hidden bg-ink-50">
-                                    <img
-                                        src={m.avatar}
-                                        alt={m.name}
-                                        loading="lazy"
-                                        className="h-full w-full object-cover object-[50%_25%] transition duration-500 group-hover:scale-[1.03]"
-                                    />
+                                    <Avatar src={m.avatar} name={m.name} />
                                 </div>
                                 <div className="flex flex-1 flex-col p-6">
                                     <p className="text-xs font-semibold uppercase tracking-wider text-brand-600">{m.role}</p>
