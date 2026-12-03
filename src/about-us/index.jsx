@@ -335,9 +335,10 @@ function ClosingCta() {
                                 Start a conversation
                                 <Icon name="arrow-right" className="h-4 w-4"/>
                             </Link>
-                            <Link to="/members" className="btn-ghost-dark px-6 py-3.5 text-base">
-                                Meet the team
-                            </Link>
+                            <a href={COMPANY.demoUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost-dark px-6 py-3.5 text-base">
+                                <Icon name="clock" className="h-4 w-4"/>
+                                Book a demo
+                            </a>
                         </div>
                     </div>
                 </Reveal>

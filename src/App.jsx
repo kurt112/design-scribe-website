@@ -2,7 +2,6 @@ import {useEffect} from 'react';
 import NavBar from "./navbar/index.jsx";
 import {Route, Routes, useLocation} from "react-router-dom";
 import AboutUs from "./about-us/index.jsx";
-import Members from "./members/index.jsx";
 import Footer from "./footer/index.jsx";
 import ContactUs from "./contact-us/index.jsx";
 import Privacy from "./privacy/index.jsx";
@@ -44,7 +43,7 @@ function App() {
                     <Route path="/products" element={<Products/>}/>
                     <Route path="/products/:slug" element={<ProductPage/>}/>
                     <Route path="/industries/:slug" element={<IndustryPage/>}/>
-                    <Route path="/members" element={<Members/>}/>
+                    {/*<Route path="/members" element={<Members/>}/>*/}
                     <Route path="/contact-us" element={<ContactUs/>}/>
                     <Route path="/privacy" element={<Privacy/>}/>
                     {/*<Route path="/clients" element={<Clients/>}/>*/}

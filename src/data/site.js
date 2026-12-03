@@ -25,10 +25,6 @@ export const PAGE_META = {
         title: 'Software Development Services | DesignScribe',
         description: 'Custom software, SaaS, web and mobile app development, UI/UX design, and QA for Philippine businesses, from one team.',
     },
-    '/members': {
-        title: 'Our Team | DesignScribe',
-        description: 'Meet the DesignScribe team of product designers, full-stack engineers, and QA specialists who build your software.',
-    },
     '/contact-us': {
         title: 'Contact Us | DesignScribe',
         description: 'Tell us about your project. Get a scoped plan for custom software, SaaS development, UI/UX design, or QA from DesignScribe.',
@@ -43,7 +39,6 @@ export const NAV_LINKS = [
     { to: '/', label: 'About Us' },
     { to: '/services', label: 'Services' },
     { to: '/products', label: 'Products' },
-    { to: '/members', label: 'Members' },
     { to: '/contact-us', label: 'Contact us' },
 ];
 
@@ -243,7 +238,6 @@ export const SEARCH_INDEX = [
     { label: 'DS Basketball', hint: 'Product', to: '/products/ds-basketball', keywords: 'basketball league sports scores stats box score teams players courtside' },
     { label: 'DS Pickleball', hint: 'Product', to: '/products/ds-pickleball', keywords: 'pickleball league club scores rally doubles standings brackets players' },
     { label: 'Riders Quest', hint: 'Product', to: '/products/riders-quest', keywords: 'riders motorcycle bike ride quest check in xp rewards cafe viewpoint map game' },
-    { label: 'Members', hint: 'Meet the team', to: '/members', keywords: 'team people staff' },
     { label: 'Contact us', hint: 'Start a project', to: '/contact-us', keywords: 'email quote get started message book demo call meeting calendly' },
     { label: 'Privacy Policy', hint: 'Legal', to: '/privacy', keywords: 'privacy data legal' },
 ];
